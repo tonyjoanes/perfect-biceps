@@ -1,0 +1,29 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "resourceGroupName": {
+      "value": "rg-myapp-prod"
+    },
+    "location": {
+      "value": "eastus"
+    },
+    "environment": {
+      "value": "prod"
+    },
+    "appName": {
+      "value": "myapp"
+    },
+    "tags": {
+      "value": {
+        "Environment": "Production",
+        "Project": "MyApp",
+        "ManagedBy": "Bicep",
+        "CostCenter": "Engineering",
+        "Owner": "OpsTeam",
+        "Criticality": "High",
+        "DataClassification": "Confidential"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "resourceGroupName": {
+      "value": "rg-myapp-dev"
+    },
+    "location": {
+      "value": "eastus"
+    },
+    "environment": {
+      "value": "dev"
+    },
+    "appName": {
+      "value": "myapp"
+    },
+    "tags": {
+      "value": {
+        "environment": "dev",
+        "managedBy": "bicep",
+        "project": "golden-path",
+        "costCenter": "engineering"
+      }
+    }
+  }
+}

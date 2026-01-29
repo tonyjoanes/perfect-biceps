@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "resourceGroupName": {
+      "value": "rg-mywebapi-dev"
+    },
+    "location": {
+      "value": "eastus"
+    },
+    "environment": {
+      "value": "dev"
+    },
+    "appName": {
+      "value": "mywebapi"
+    },
+    "enableServiceBus": {
+      "value": true
+    },
+    "serviceBusTopics": {
+      "value": [
+        {
+          "name": "orders",
+          "maxMessageSizeInKilobytes": 256,
+          "requiresDuplicateDetection": false,
+          "enableBatchedOperations": true
+        },
+        {
+          "name": "notifications",
+          "maxMessageSizeInKilobytes": 256,
+          "requiresDuplicateDetection": false,
+          "enableBatchedOperations": true
+        },
+        {
+          "name": "events",
+          "maxMessageSizeInKilobytes": 256,
+          "requiresDuplicateDetection": false,
+          "enableBatchedOperations": true
+        }
+      ]
+    },
+    "tags": {
+      "value": {
+        "environment": "dev",
+        "managedBy": "bicep",
+        "project": "web-api-golden-path",
+        "costCenter": "engineering"
+      }
+    }
+  }
+}
